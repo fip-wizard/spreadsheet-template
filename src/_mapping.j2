@@ -8,7 +8,7 @@
 {%- set communityName = "" -%}
 {%- set communityURI = "" -%}
 {%- if communityReply and communityReply.value.value.value -%}
-{%- if communityReply.value.value.type == 'IntegrationType' -%}
+{%- if communityReply.value.value.type == 'IntegrationType' and 'thing' in (communityReply.value.value.raw or {}) -%}
     {%- set communityURI = communityReply.value.value.raw.thing.value -%}
     {%- set communityName = communityReply.value.value.raw.label.value -%}
 {%- elif communityReply.value.value.value.startswith('http') -%}
@@ -30,7 +30,7 @@
 {%- set doTypeName = "" -%}
 {%- set doTypeURI = "" -%}
 {%- if doTypeReply and doTypeReply.value.value.value -%}
-{%- if doTypeReply.value.value.type == 'IntegrationType' -%}
+{%- if doTypeReply.value.value.type == 'IntegrationType' and 'thing' in (doTypeReply.value.value.raw or {}) -%}
     {%- set doTypeURI = doTypeReply.value.value.raw.thing.value -%}
     {%- set doTypeName = doTypeReply.value.value.raw.label.value -%}
 {%- elif doTypeReply.value.value.value.startswith('http') -%}
@@ -46,7 +46,7 @@
 {%- set caseStudyName = "" -%}
 {%- set caseStudyURI = "" -%}
 {%- if caseStudyReply and caseStudyReply.value.value.value -%}
-{%- if caseStudyReply.value.value.type == 'IntegrationType' -%}
+{%- if caseStudyReply.value.value.type == 'IntegrationType' and 'thing' in (caseStudyReply.value.value.raw or {}) -%}
     {%- set caseStudyURI = caseStudyReply.value.value.raw.thing.value -%}
     {%- set caseStudyName = caseStudyReply.value.value.raw.label.value -%}
 {%- elif caseStudyReply.value.value.value.startswith('http') -%}
@@ -91,7 +91,7 @@
 
             {#- resource -#}
             {%- if resourceReply and resourceReply.value.value.value -%}
-            {%- if resourceReply.value.value.type == 'IntegrationType' -%}
+            {%- if resourceReply.value.value.type == 'IntegrationType' and 'thing' in (resourceReply.value.value.raw or {}) -%}
                 {%- set resourceURI = resourceReply.value.value.raw.thing.value -%}
                 {%- set resourceName = resourceReply.value.value.raw.label.value -%}
             {%- elif resourceReply.value.value.value.startswith('http') -%}
@@ -109,7 +109,7 @@
 
                 {#- replacement -#}
                 {%- if replacementReply and replacementReply.value.value.value -%}
-                {%- if replacementReply.value.value.type == 'IntegrationType' -%}
+                {%- if replacementReply.value.value.type == 'IntegrationType' and 'thing' in (replacementReply.value.value.raw or {}) -%}
                     {%- set replacementURI = replacementReply.value.value.raw.thing.value -%}
                     {%- set replacementName = replacementReply.value.value.raw.label.value -%}
                 {%- elif replacementReply.value.value.value.startswith('http') -%}

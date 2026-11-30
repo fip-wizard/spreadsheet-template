@@ -10,6 +10,7 @@
 - Export the R-FIP supporting declarations that have their own questions
 - Fix quoting in CSV exports (quotes were HTML-escaped instead of doubled)
 - Fix the year of the publication date in CSV metadata (four digits)
+- Use the reply text when an integration reply has no resource URI
 
 ### 1.0.0
 
