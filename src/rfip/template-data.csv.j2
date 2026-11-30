@@ -3,5 +3,5 @@
 {%- import "src/_mapping.j2" as mapping with context -%}
 "Question ID","Question","FSR name","FSR URI"
 {%- for d in mapping.declarations %}
-"{{ d.question }}","{{ d.note }}","{{ d.resourceName }}","{{ d.resourceURI }}"
+{{ mapping.csv(d.question) }},{{ mapping.csv(d.note) }},{{ mapping.csv(d.resourceName) }},{{ mapping.csv(d.resourceURI) }}
 {%- endfor %}

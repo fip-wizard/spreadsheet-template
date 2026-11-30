@@ -4,6 +4,14 @@
 
 ## Changelog
 
+### 1.1.0
+
+- Support FIP 5.1.11 and R-FIP 1.1.9: new supporting declarations (SF4-FPS, SA1.1-IS, SI2-VS, SI3-VS, SR1.1-ODRL, SR1.3-FAS, SR1.3-FVS, SR1.3-FW, SR1.3-FANS), removed SF1-PP, SF4-PP and SR1.3-FSS
+- Export the R-FIP supporting declarations that have their own questions
+- Fix quoting in CSV exports (quotes were HTML-escaped instead of doubled)
+- Fix the year of the publication date in CSV metadata (four digits)
+- Use the reply text when an integration reply has no resource URI
+
 ### 1.0.0
 
 - Adjusted as working spreadsheet for both FIP and R-FIP
