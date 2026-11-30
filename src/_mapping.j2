@@ -1,7 +1,7 @@
 {%- import "src/_uuids.j2" as uuids with context -%}
 {#- CSV field: quoted, quotes doubled, not HTML-escaped -#}
 {%- macro csv(value) -%}"{{ (value|string).replace('"', '""')|safe }}"{%- endmacro -%}
-{%- set isReferenceFIP = ctx.knowledgeModelPackage.kmId == 'reference-fip' -%}
+{%- set isReferenceFIP = ctx.knowledgeModelPackage.id == 'gofair.reference-fip' -%}
 {#- METADATA -#}
 {#- community (Integration question) -#}
 {%- set communityReply = repliesMap[uuids.communityPath] -%}

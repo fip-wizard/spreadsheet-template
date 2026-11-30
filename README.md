@@ -4,6 +4,10 @@
 
 ## Changelog
 
+### 2.0.0
+
+- Update to metamodel 19.0 (FAIR Wizard 5.0)
+
 ### 1.1.0
 
 - Support FIP 5.1.11 and R-FIP 1.1.9: new supporting declarations (SF4-FPS, SA1.1-IS, SI2-VS, SI3-VS, SR1.1-ODRL, SR1.3-FAS, SR1.3-FVS, SR1.3-FW, SR1.3-FANS), removed SF1-PP, SF4-PP and SR1.3-FSS

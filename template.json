@@ -1,23 +1,19 @@
 {
-    "templateId": "fip-spreadsheet",
-    "organizationId": "gofair",
-    "version": "1.1.0",
+    "version": "2.0.0",
     "name": "FIP Spreadsheet",
     "description": "Export FIP or R-FIP as tabular data/spreadsheet",
     "license": "Apache-2.0",
-    "metamodelVersion": "18.0",
+    "metamodelVersion": "19.0",
     "allowedPackages": [
         {
-            "orgId": "gofair",
-            "kmId": "FIP",
             "minVersion": "5.1.11",
-            "maxVersion": null
+            "maxVersion": null,
+            "id": "gofair.FIP"
         },
         {
-            "orgId": "gofair",
-            "kmId": "reference-fip",
             "minVersion": "1.1.9",
-            "maxVersion": null
+            "maxVersion": null,
+            "id": "gofair.reference-fip"
         }
     ],
     "formats": [
@@ -28,8 +24,7 @@
             "steps": [
                 {
                     "name": "json",
-                    "options": {
-                    }
+                    "options": {}
                 }
             ]
         },
@@ -89,5 +84,7 @@
         "files": [
             "src/**/*"
         ]
-    }
+    },
+    "id": "gofair.fip-spreadsheet",
+    "language": "en"
 }
