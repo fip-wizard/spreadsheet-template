@@ -1,13 +1,13 @@
 {%- set km = ctx.knowledgeModel -%}
 {%- set repliesMap = ctx.project.replies -%}
 {%- import "src/_mapping.j2" as mapping with context -%}
-"Publication Date","{{ mapping.metadata.pubDate|datetime_format("%y-%m-%dT%H:%M:%SZ") }}"
-"Community Name","{{ mapping.metadata.communityName }}"
-"Community URI","{{ mapping.metadata.communityURI }}"
-"Data Stewards","{{ mapping.metadata.dataStewards|join(', ') }}"
-"DO Type Name","{{ mapping.metadata.doTypeName }}"
-"DO Type URI","{{ mapping.metadata.doTypeURI }}"
-"DO URL","{{ mapping.metadata.doUrl }}"
-"Case Study Name","{{ mapping.metadata.caseStudyName }}"
-"Case Study URI","{{ mapping.metadata.caseStudyURI }}"
-"Version","{{ mapping.metadata.version }}"
+"Publication Date",{{ mapping.csv(mapping.metadata.pubDate|datetime_format("%Y-%m-%dT%H:%M:%SZ")) }}
+"Community Name",{{ mapping.csv(mapping.metadata.communityName) }}
+"Community URI",{{ mapping.csv(mapping.metadata.communityURI) }}
+"Data Stewards",{{ mapping.csv(mapping.metadata.dataStewards|join(', ')) }}
+"DO Type Name",{{ mapping.csv(mapping.metadata.doTypeName) }}
+"DO Type URI",{{ mapping.csv(mapping.metadata.doTypeURI) }}
+"DO URL",{{ mapping.csv(mapping.metadata.doUrl) }}
+"Case Study Name",{{ mapping.csv(mapping.metadata.caseStudyName) }}
+"Case Study URI",{{ mapping.csv(mapping.metadata.caseStudyURI) }}
+"Version",{{ mapping.csv(mapping.metadata.version) }}
