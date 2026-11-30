@@ -1,5 +1,5 @@
 {%- set km = ctx.knowledgeModel -%}
-{%- set repliesMap = ctx.project.replies -%}
+{%- set repliesMap = ctx.questionnaire.replies -%}
 {%- set dc = ctx|to_context_obj -%}
 {%- import "src/_mapping.j2" as mapping with context -%}
 
@@ -13,7 +13,7 @@
     "author": author,
     "category": "FIP Wizard",
     "keywords": "FAIR Data,Community,FAIR Implementation Profile,FAIR Choices",
-    "created": dc.doc.created_at|datetime_format("%Y-%m-%d"),
+    "created": dc.document.created_at|datetime_format("%Y-%m-%d"),
 } -%}
 {%- set formats = {
     "heading": { "bold": true },
